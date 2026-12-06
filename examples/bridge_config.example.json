@@ -1,0 +1,1 @@
+{"allowed_apps":{"chrome":"C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe","notepad":"C:\\Windows\\System32\\notepad.exe"},"allowed_folders":["D:\\muse-bridge\\shared_work"],"poll_interval_seconds":2,"relay_url":"http://127.0.0.1:8765","token":"AUTO_GENERATE","trash_retention_days":30}

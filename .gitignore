@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.tmp
+
+# Bridge runtime state — never commit these (they hold the token and job data)
+bridge_config.json
+jobs.json
+lockout.json
+audit.jsonl
+audit.log
+security.log
+script_hashes.json
+STOP.txt
+gui_enabled.txt
+
+# Bridge work folders (created at runtime on the Windows PC)
+shared_work/
+.trash/
+quarantine/
+screenshots/
+data/
